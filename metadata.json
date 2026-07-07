@@ -1,0 +1,6 @@
+{
+  "name": "Manish Dairy",
+  "description": "Premium commercial management application for Manish Dairy supporting multi-branch billing, customer profiles, milk collection, offline sync, and automated reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
